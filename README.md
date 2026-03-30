@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-CAHE850802MGRMRS04
+CAHE850802MGRMRS04
